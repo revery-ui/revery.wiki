@@ -1,3 +1,3 @@
 
 - [Roadmap](./Roadmap)
-- [How to Contribute](./How-To-Contribute)
+- [Building & Installing](./Building-&-Installing)
