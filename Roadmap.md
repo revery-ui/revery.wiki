@@ -50,9 +50,10 @@ Some tentative work we need to do, in no particular order:
 - Audio Support
     - [ ] Wav file playback
     - [ ] MP3 file playback
-- Example apps
-    - [x] [Quickstart](https://github.com/bryphe/revery-quick-start) / Hello World
+- Example app ideas
+    - [x] [Quickstart](https://github.com/revery-ui/revery-quick-start) / Hello World
     - [x] Calculator
     - [x] Todo List
-    - [ ] Hacker News
-    - [.] Flappy Bird
+    - [ ] Hacker News Reader
+    - [ ] Flappy Bird
+    - [ ] Minesweeper
