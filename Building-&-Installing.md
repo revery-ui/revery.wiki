@@ -1,0 +1,103 @@
+## Building & Installing
+
+### Install [esy](https://esy.sh/)
+
+`esy` is like `npm` for native code. If you don't have it already, install it by running:
+```
+npm install -g esy
+```
+
+> __NOTE:__ Revery requires `esy` at version 0.5.6+
+
+### Building
+
+- `esy install`
+- `esy build`
+
+#### For `macOS` users
+
+If your build takes too much time then you can pre-install some libraries:
+
+- `brew install cmake`
+- `brew install libpng ragel`
+
+#### For `Linux` users
+
+Install the following packages with your package manager of choice:
+
+* `cmake`
+* `ragel`
+
+##### For `Ubuntu` you may need these additional packages
+* `libpng-dev`
+* `libbz2-dev`
+* `m4`
+* `xorg-dev`
+* `libglu1-mesa-dev`
+* `libharfbuzz-dev`
+* `libgtk-3-dev`
+
+> __NOTE:__ `reason-fontkit` (a dependency of `revery`) requires `harfbuzz` 1.7.7+. This means `revery` requires Ubuntu 18.10+ (or you can install `libharfbuzz-dev@1.8.8` by [adding 'cosmic' packages to your sources](https://makandracards.com/makandra/47558-how-to-install-packages-from-newer-ubuntu-releases), but proceed with caution since you can break other packages this way)
+
+> __NOTE:__ If `esy build` produces an error about `libpangoft2` then try deleting the `./_esy` and `~/.esy` directories and run run `esy install` and `esy build` again.
+
+##### For `Fedora` you may need these additional packages
+* `libpng-devel`
+* `bzip2-devel`
+* `m4`
+* `xorg-x11-server-devel`
+* `mesa-libGLU-devel`
+* `harfbuzz-devel`
+
+> __NOTE:__ `reason-fontkit` (a dependency of `revery`) requires `harfbuzz` 1.7.7+. This means `revery` requires Fedora 29+
+
+#### For `Windows` native
+
+No additional dependencies needed. 
+
+> __NOTE:__ `esy` requires building from an Administrator prompt (either `cmd.exe` or `Powershell`).
+
+#### For `Windows` Subsystem for Linux (`WSL`)
+
+Make sure to check the specific requirements for your Linux distribution, above.
+
+> __NOTE:__ Hardware acceleration is not enabled by default in WSL (instead, WSL will fall-back to a _software_ renderer). This is problematic for performance - for that reason, we recommend building and running Revery natively on Windows instead of with WSL. For more info see: (https://github.com/Microsoft/WSL/issues/637 and a [potential workaround](https://superuser.com/questions/1238925/use-accelerated-graphics-on-windows-10-linux-subsystem-with-xming))
+
+### Running
+
+#### Native Build
+
+After building, you can run the example app by running:
+
+- `esy x Examples`
+
+Check out our [examples](https://github.com/revery-ui/revery/tree/master/examples) to see how they work!
+
+#### JavaScript Build
+
+You can also build the example app for JavaScript by running:
+
+- `esy '@js' install`
+- `esy '@js' run`
+
+And navigating your browser to the locally hosted URL.
+
+### Tests
+
+Tests can be run with:
+
+- `esy b dune runtest`
+
+### Benchmarks
+
+Benchmarks can be built & run with:
+
+- `esy '@bench' run`
+
+### Documentation
+
+Documentation can be built & run with:
+
+- `esy '@doc' run`
+
+> NOTE: This will start an http-server at localhost; open a URL at the specified address to the view latest docs.
