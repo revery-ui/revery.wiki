@@ -6,11 +6,10 @@ It's early days for `revery` and we still have a lot of work ahead!
 Some tentative work we need to do, in no particular order:
 
 - UI Infrastructure
+    - [ ] Skia Integration
     - [x] Styles
-    - [x] State management / Redux-like layer
     - [x] Focus Management
     - [x] Input handling
-    - [x] Animations
     - [ ] Gestures
     - [x] Transforms
     - [ ] Compositing / Container
@@ -24,6 +23,17 @@ Some tentative work we need to do, in no particular order:
     - [x] Slider
     - [x] Checkbox
     - [x] ScrollView
+- Native Integration
+    - [ ] [Tray API](https://github.com/revery-ui/revery/issues/322)
+    - [ ] [Dialog API](https://github.com/revery-ui/revery/issues/249)
+    - [ ] [Menu API](https://github.com/revery-ui/revery/issues/250)
+    - [x] Alert API
+    - [ ] Native Text Input
+- Accessibility
+    - [ ] Windows: Integrate with MS Active Accessibility
+    - [ ] OSX: Integrate with `NSAccessibility` APIs
+    - [ ] Linux: Integrate with ATK 
+    - [ ] JS: Accessibility via DOM elements
 - Platform support
     - [x] Windows
     - [x] OSX
@@ -44,3 +54,5 @@ Some tentative work we need to do, in no particular order:
     - [x] [Quickstart](https://github.com/bryphe/revery-quick-start) / Hello World
     - [x] Calculator
     - [x] Todo List
+    - [ ] Hacker News
+    - [.] Flappy Bird
