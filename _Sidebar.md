@@ -1,3 +1,3 @@
-__Project Management__
 
 - [Roadmap](./Roadmap)
+- [How to Contribute](./How-To-Contribute)
