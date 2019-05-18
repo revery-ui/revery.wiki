@@ -55,5 +55,5 @@ Some tentative work we need to do, in no particular order:
     - [x] Calculator
     - [x] Todo List
     - [ ] Hacker News Reader
-    - [ ] Flappy Bird
+    - [x] Flappy Bird
     - [ ] Minesweeper
