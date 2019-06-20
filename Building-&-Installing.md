@@ -11,6 +11,8 @@ npm install -g esy
 
 ### Building
 
+- `git clone https://github.com/revery-ui/revery`
+- `cd revery`
 - `esy install`
 - `esy build`
 
