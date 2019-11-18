@@ -53,6 +53,21 @@ Install the following packages with your package manager of choice:
 
 > __NOTE:__ `reason-fontkit` (a dependency of `revery`) requires `harfbuzz` 1.7.7+. This means `revery` requires Fedora 29+
 
+##### For `Archlinux` you may need these additional packages assuming you have `base` and `base-devel` package.
+* `libpng`
+* `libxcursor`
+* `libxi`
+* `libxinerama`
+* `libxrandr`
+* `harfbuzz`
+* `glu`
+* `gtk3`
+* `fontconfig` (required by reason-font-manager might be removed in the next release)
+
+> __NOTE:__ if esy fail with `shasum` not found try to run with `PATH=/usr/bin/core_perl:$PATH esy` instead of `esy`. (You might get this error in docker).
+
+(For unknown reason gtk3 is not found inside docker when we are a non-root user. I can't manage to install esy as root but it is not recommended through)
+
 #### For `Windows` native
 
 No additional dependencies needed. 
