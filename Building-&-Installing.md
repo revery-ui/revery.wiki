@@ -7,7 +7,7 @@
 npm install -g esy
 ```
 
-> __NOTE:__ Revery requires `esy` at version 0.5.6+
+> __NOTE:__ Revery requires `esy` at version 0.6.0+
 
 ### Building
 
