@@ -30,7 +30,7 @@ Install the following packages with your package manager of choice:
 * `cmake`
 * `ragel`
 
-Depending on your OS you may slso need to install `nasm`
+Depending on your distribution you may also need to install `nasm`
 
 ##### For `Ubuntu` you may need these additional packages
 * `libpng-dev`
