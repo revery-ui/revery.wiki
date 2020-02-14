@@ -30,7 +30,7 @@ Install the following packages with your package manager of choice:
 * `cmake`
 * `ragel`
 
-Depending on your OS you may need also to download `nasm`
+Depending on your OS you may slso need to install `nasm`
 
 ##### For `Ubuntu` you may need these additional packages
 * `libpng-dev`
@@ -40,6 +40,7 @@ Depending on your OS you may need also to download `nasm`
 * `libglu1-mesa-dev`
 * `libharfbuzz-dev`
 * `libgtk-3-dev`
+* `nasm`
 
 > __NOTE:__ `reason-fontkit` (a dependency of `revery`) requires `harfbuzz` 1.7.7+. This means `revery` requires Ubuntu 18.10+ (or you can install `libharfbuzz-dev@1.8.8` by [adding 'cosmic' packages to your sources](https://makandracards.com/makandra/47558-how-to-install-packages-from-newer-ubuntu-releases), but proceed with caution since you can break other packages this way)
 
@@ -52,6 +53,7 @@ Depending on your OS you may need also to download `nasm`
 * `xorg-x11-server-devel`
 * `mesa-libGLU-devel`
 * `harfbuzz-devel`
+* `nasm`
 
 > __NOTE:__ `reason-fontkit` (a dependency of `revery`) requires `harfbuzz` 1.7.7+. This means `revery` requires Fedora 29+
 
@@ -65,6 +67,7 @@ Depending on your OS you may need also to download `nasm`
 * `glu`
 * `gtk3`
 * `fontconfig` (required by reason-font-manager might be removed in the next release)
+* `nasm`
 
 > __NOTE:__ if esy fail with `shasum` not found try to run with `PATH=/usr/bin/core_perl:$PATH esy` instead of `esy`. (You might get this error in docker).
 
