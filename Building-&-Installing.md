@@ -68,6 +68,7 @@ Depending on your distribution you may also need to install `nasm`
 * `gtk3`
 * `fontconfig` (required by reason-font-manager might be removed in the next release)
 * `nasm`
+* `clang`
 
 > __NOTE:__ if esy fail with `shasum` not found try to run with `PATH=/usr/bin/core_perl:$PATH esy` instead of `esy`. (You might get this error in docker).
 
