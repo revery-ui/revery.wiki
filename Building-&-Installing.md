@@ -41,6 +41,7 @@ Depending on your distribution you may also need to install `nasm`
 * `libharfbuzz-dev`
 * `libgtk-3-dev`
 * `nasm`
+* `clang`
 
 > __NOTE:__ `reason-fontkit` (a dependency of `revery`) requires `harfbuzz` 1.7.7+. This means `revery` requires Ubuntu 18.10+ (or you can install `libharfbuzz-dev@1.8.8` by [adding 'cosmic' packages to your sources](https://makandracards.com/makandra/47558-how-to-install-packages-from-newer-ubuntu-releases), but proceed with caution since you can break other packages this way)
 
