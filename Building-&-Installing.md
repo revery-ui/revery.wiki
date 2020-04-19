@@ -30,7 +30,7 @@ Install the following packages with your package manager of choice:
 * `cmake`
 * `ragel`
 
-Depending on your distribution you may also need to install `nasm`
+Depending on your distribution you may also need to install `nasm`. If you get failure because a .h is not found make sure to have installed the dev version of the package. For instance `libfontconfig1-dev` often it has `-dev` or `-devel` suffix.
 
 ##### For `Ubuntu` you may need these additional packages
 * `libpng-dev`
@@ -40,6 +40,7 @@ Depending on your distribution you may also need to install `nasm`
 * `libglu1-mesa-dev`
 * `libharfbuzz-dev`
 * `libgtk-3-dev`
+* `libfontconfig1-dev`
 * `nasm`
 * `clang`
 
