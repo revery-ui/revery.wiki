@@ -25,6 +25,8 @@ If your build takes too much time then you can pre-install some libraries:
 
 #### For `Linux` users
 
+We use a version of esy-skia that require `python`**2** or a binary called `python` but still v2. We haven't merged upstream where they require `python`**3**.
+
 Install the following packages with your package manager of choice:
 
 * `cmake`
