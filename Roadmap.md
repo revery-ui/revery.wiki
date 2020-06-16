@@ -6,7 +6,7 @@ It's early days for `revery` and we still have a lot of work ahead!
 Some tentative work we need to do, in no particular order:
 
 - UI Infrastructure
-    - [ ] Skia Integration
+    - [x] Skia Integration
     - [x] Styles
     - [x] Focus Management
     - [x] Input handling
@@ -23,6 +23,7 @@ Some tentative work we need to do, in no particular order:
     - [x] Slider
     - [x] Checkbox
     - [x] ScrollView
+    - [ ] Dropdown (we need to bring back)
 - Native Integration
     - [ ] [Tray API](https://github.com/revery-ui/revery/issues/322)
     - [ ] [Dialog API](https://github.com/revery-ui/revery/issues/249)
@@ -38,12 +39,12 @@ Some tentative work we need to do, in no particular order:
     - [x] Windows
     - [x] OSX
     - [x] Linux
-    - [x] Web (JS + Wasm)
+    - [ ] Web (JS + Wasm) (we need to bring back)
 - Mobile support
-    - [ ] Compilation to iOS
+    - [-] Compilation to iOS (need to be merged): ![Revery examples app on IPhone](https://cdn.discordapp.com/attachments/235198962498273282/710602200761761802/EYAfti9XYAEPqcK.png)
     - [ ] Compilation to Android
 - Developer Experience
-    - [ ] Hot reloading
+    - [ ] Hot reloading (WIP)
     - [ ] 'Time travel' debugging across states
     - [ ] Integrated debugger
     - [ ] Integrated performance profiler
