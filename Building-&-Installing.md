@@ -48,7 +48,13 @@ Depending on your distribution you may also need to install `nasm`. If you get f
 
 > __NOTE:__ `reason-fontkit` (a dependency of `revery`) requires `harfbuzz` 1.7.7+. This means `revery` requires Ubuntu 18.10+ (or you can install `libharfbuzz-dev@1.8.8` by [adding 'cosmic' packages to your sources](https://makandracards.com/makandra/47558-how-to-install-packages-from-newer-ubuntu-releases), but proceed with caution since you can break other packages this way)
 
-> __NOTE:__ If `esy build` produces an error about `libpangoft2` then try deleting the `./_esy` and `~/.esy` directories and run run `esy install` and `esy build` again.
+> __NOTE:__ On more recent versions of Ubuntu, you may get a build error regarding libpangoft2. To fix this, first try adding the following to the root of your `package.json`:
+> ```
+>   "resolutions": {
+>    "esy-harfbuzz": "github:Et7f3/esy-harfbuzz#4309597b403374fe65868e8971c114555c96c6e4"
+>   },
+> ```
+> If this doesn't work, try deleting your `./_esy` and `~/.esy` directories and re-running `esy install` and `esy build`. If the error persists, feel free to open an issue.
 
 ##### For `Fedora` you may need these additional packages
 * `libpng-devel`
