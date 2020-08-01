@@ -86,7 +86,12 @@ Depending on your distribution you may also need to install `nasm`. If you get f
 
 #### For `Windows` native
 
-No additional dependencies needed. 
+Revery depends on `esy-skia` which requires `Microsoft Visual Studio 2017 VC Tools`.
+
+This can be installed in one of two ways:
+
+ - NPM: `npm install -g windows-build-tools`
+ - `chocolately`: `choco install visualstudio2017buildtools visualstudio2017-workload-vctools -y`
 
 > __NOTE:__ `esy` requires building from an Administrator prompt (either `cmd.exe` or `Powershell`).
 
