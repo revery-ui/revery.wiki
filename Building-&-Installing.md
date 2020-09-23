@@ -107,7 +107,8 @@ Make sure to check the specific requirements for your Linux distribution, above.
 
 After building, you can run the example app by running:
 
-- `esy x Examples`
+- `esy '@examples' install`
+- `esy '@examples' run`
 
 Check out our [examples](https://github.com/revery-ui/revery/tree/master/examples) to see how they work!
 
