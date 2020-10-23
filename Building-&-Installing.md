@@ -35,6 +35,9 @@ Install the following packages with your package manager of choice:
 Depending on your distribution you may also need to install `nasm`. If you get failure because a .h is not found make sure to have installed the dev version of the package. For instance `libfontconfig1-dev` often it has `-dev` or `-devel` suffix.
 
 ##### For `Ubuntu` you may need these additional packages
+
+If you haven't installed it already `build-essential` is required for some basic build tools.
+
 * `libpng-dev`
 * `libbz2-dev`
 * `m4`
@@ -57,15 +60,24 @@ Depending on your distribution you may also need to install `nasm`. If you get f
 > If this doesn't work, try deleting your `./_esy` and `~/.esy` directories and re-running `esy install` and `esy build`. If the error persists, feel free to open an issue.
 
 ##### For `Fedora` you may need these additional packages
+
+If you haven't installed it already `@development-tools` is required for some basic build tools.
+
 * `libpng-devel`
 * `bzip2-devel`
-* `m4`
 * `xorg-x11-server-devel`
 * `mesa-libGLU-devel`
 * `harfbuzz-devel`
+* `libXext-devel`
+* `fontconfig-devel`
 * `nasm`
+* `m4`
+* `libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel libXxf86vm-devel` - Possibly needed on newer Fedora versions.
+* `perl-Digest-SHA` - Only if missing `shasum`.
 
 > __NOTE:__ `reason-fontkit` (a dependency of `revery`) requires `harfbuzz` 1.7.7+. This means `revery` requires Fedora 29+
+
+> __NOTE:__ Currently `esy-skia` requires Python 2 to install. If your version of Fedora lacks that, you may need to install `python27`.
 
 ##### For `Archlinux` you may need these additional packages assuming you have `base` and `base-devel` package.
 * `libpng`
