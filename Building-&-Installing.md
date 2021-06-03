@@ -63,6 +63,8 @@ If you haven't installed it already `build-essential` is required for some basic
 
 If you haven't installed it already `@development-tools` is required for some basic build tools.
 
+* `clang`
+* `libasan`
 * `libpng-devel`
 * `bzip2-devel`
 * `xorg-x11-server-devel`
